@@ -1,0 +1,31 @@
+# Data
+Kaggle_Prepared/
+data/
+*.npy
+*.pkl
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# ML artifacts
+catboost_info/
+*.cbm
+wandb/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+desktop.ini
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
